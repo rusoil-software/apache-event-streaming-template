@@ -1,0 +1,15 @@
+-- TODO: создайте Flink SQL source table для топика wikipedia-events.
+-- Согласуйте имена и типы полей с контрактом в README.
+--
+-- Не забудьте определить:
+--   connector = kafka
+--   topic = wikipedia-events
+--   properties.bootstrap.servers = kafka:29092
+--   properties.group.id = уникальная группа эксперимента
+--   format = json
+--
+-- Добавьте вычисляемое поле event_timestamp из event_time.
+-- Добавьте WATERMARK FOR event_timestamp с выбранной стратегией.
+--
+-- Вопрос: в каких единицах хранится event_time и почему это важно
+-- при преобразовании в TIMESTAMP_LTZ?
